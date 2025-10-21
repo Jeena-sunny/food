@@ -17,6 +17,7 @@
        .dark-bg{
         background-color: var(--dark-bg);
        }
+    
 .nav-item>a
         {
  color: var(--text-secondary);
@@ -46,7 +47,7 @@
         box-shadow:4px 5px 25px white;
         }
         .secondaary-text{
-            background-color: var(-card-bgyyy);
+            background-color: var(-card-bg);
         }
         .card{
             
@@ -76,5 +77,43 @@
   -moz-appearance: none;
    
 }
+.colo{
 
-       
+  background: var(--gradient-2);
+            
+}
+.text{
+      background-color:var(--card-bg);
+}
+.main:hover{
+color: var(--secondary-color); 
+}  
+.main{
+    color: var(--primary-color);
+    background-color: var(--card-bg);
+} 
+.texter{
+
+    width: 818px;
+}   
+.touch{
+    color:var(--text-secondary);
+    transition: transform .5s ease-in;
+} 
+.touch:hover{
+    transform:translateY(-6px) ;
+        color: var(--primary-color);
+}
+.v{
+         background: var(--gradient-1);
+   
+}
+nav.navbar {
+  position: fixed;  
+  top: 0;
+  left: 0;
+  width: 100%;       
+  z-index: 1030;    
+  background-color: #000; /* or your dark-bg color */
+}
+
